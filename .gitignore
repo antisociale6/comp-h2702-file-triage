@@ -1,0 +1,13 @@
+# Supplied teaching inputs are obtained separately from the course package.
+/sample_*
+/hashes_reference.csv
+/README.txt
+*.zip
+
+# Local Python and editor files
+__pycache__/
+*.py[cod]
+.venv/
+.vscode/
+Thumbs.db
+.DS_Store
